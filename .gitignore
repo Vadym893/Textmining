@@ -214,3 +214,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+#project
+clustering/
+ngrams/
+topic_modeling/
+wordclouds/
