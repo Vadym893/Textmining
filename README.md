@@ -67,9 +67,5 @@ What happens:
 1. Each document is split into individual word tokens
 2. Tokens include words and punctuation (default NLTK behavior)
 3. Results stored per document
-## Example Output
-(Optional)
-- SQL snippet
-- Screenshot of dashboard
-- Sample table schema
+
 
